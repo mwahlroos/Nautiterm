@@ -5,7 +5,7 @@ Summary:        Open a terminal of your choice from Nautilus
 
 License:        GPL-2.0-or-later
 URL:            https://github.com/mwahlroos/Nautiterm
-Source0:        %{name}-%{version}.tar.gz
+Source0:        src/nautiterm/open_terminal.py
 
 BuildArch:      noarch
 Requires:       nautilus-python
@@ -16,7 +16,7 @@ Nautilus Python extension that adds an “Open Terminal Here” menu entry
 and lets you configure which terminal emulator to use.
 
 %prep
-%autosetup -n Nautiterm
+# Nothing to unpack
 
 %build
 # Nothing to build
@@ -24,7 +24,7 @@ and lets you configure which terminal emulator to use.
 %install
 rm -rf %{buildroot}
 mkdir -p %{buildroot}%{_datadir}/nautilus-python/extensions
-install -m 0644 src/nautiterm/open_terminal.py \
+install -m 0644 %{SOURCE0} \
     %{buildroot}%{_datadir}/nautilus-python/extensions/open_terminal.py
 
 %files
