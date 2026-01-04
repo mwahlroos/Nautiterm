@@ -123,6 +123,8 @@ especially since this is a minimalistic tool that's probably mostly of interest
 to power users who can deal with simply copying the file. Packaging
 contributions are welcome, though.
 
+This has been packaged by Xariann in their personal COPR for Fedora: https://copr.fedorainfracloud.org/coprs/xariann/tools/
+
 Authors
 -------
 
