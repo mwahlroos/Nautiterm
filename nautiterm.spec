@@ -1,6 +1,5 @@
 Name:           nautiterm
-# Version is managed by Packit for development builds
-Version:        0
+Version:        1
 Release:        %autorelease
 Summary:        Open a terminal of your choice from Nautilus
 
