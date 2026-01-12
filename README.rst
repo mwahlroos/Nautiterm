@@ -29,6 +29,18 @@ On **Fedora Linux** you can install the dependencies with the following command:
 
   sudo dnf install nautilus-python python3-yaml
 
+And then follow the manual installation steps below.
+
+Alternatively, this is also available in Xariann's COPR:
+
+::
+
+  sudo dnf copr enable xariann/tools
+
+::
+
+  sudo dnf install natutierm
+
 On **Ubuntu 20.04 LTS or later**, the following command should install the dependencies:
 
 ::
