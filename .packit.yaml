@@ -1,4 +1,8 @@
 # .packit.yaml
+upstream_project_url: https://github.com/xariann-pkg/Nautiterm
+copy_upstream_release_description: true
+# Ensures packit correctly increments version numbers for commit builds
+pkg_tool: fedpkg
 specfile_path: nautiterm.spec
 
 upstream_package_name: nautiterm
@@ -11,6 +15,7 @@ files_to_sync:
 jobs:
   - job: copr_build
     trigger: commit
+    branch: master
     owner: xariann
     project: tools
     targets:
