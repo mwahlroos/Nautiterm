@@ -10,7 +10,7 @@ files_to_sync:
 
 jobs:
   - job: copr_build
-    trigger: release
+    trigger: commit
     owner: xariann
     project: tools
     targets:
